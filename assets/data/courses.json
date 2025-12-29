@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "Complete Flutter Development Course",
+    "description": "Learn Flutter from scratch to advanced level. Build beautiful, fast, and native mobile apps for iOS and Android.",
+    "category": "Mobile Development",
+    "rating": 4.8,
+    "totalHours": 40,
+    "price": 99.99,
+    "imageUrl": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400",
+    "lessons": [
+      {
+        "id": "1_1",
+        "title": "Introduction to Flutter",
+        "description": "Understanding Flutter framework and Dart programming language",
+        "videoUrl": "https://example.com/video1.mp4",
+        "status": 2,
+        "duration": 30
+      },
+      {
+        "id": "1_2",
+        "title": "Setting up Development Environment",
+        "description": "Installing Flutter SDK, Android Studio, and VS Code",
+        "videoUrl": "https://example.com/video2.mp4",
+        "status": 1,
+        "duration": 25
+      },
+      {
+        "id": "1_3",
+        "title": "Creating Your First Flutter App",
+        "description": "Building a simple Hello World application",
+        "videoUrl": "https://example.com/video3.mp4",
+        "status": 0,
+        "duration": 35
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "UI/UX Design Fundamentals",
+    "description": "Master the principles of user interface and user experience design. Create stunning designs that users love.",
+    "category": "UI/UX Design",
+    "rating": 4.9,
+    "totalHours": 35,
+    "price": 89.99,
+    "imageUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400",
+    "lessons": [
+      {
+        "id": "2_1",
+        "title": "Introduction to UI/UX Design",
+        "description": "Understanding the difference between UI and UX",
+        "videoUrl": "https://example.com/video4.mp4",
+        "status": 2,
+        "duration": 20
+      },
+      {
+        "id": "2_2",
+        "title": "Design Principles",
+        "description": "Color theory, typography, and layout principles",
+        "videoUrl": "https://example.com/video5.mp4",
+        "status": 2,
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Digital Marketing Mastery",
+    "description": "Learn comprehensive digital marketing strategies including SEO, social media marketing, and content marketing.",
+    "category": "Digital Marketing",
+    "rating": 4.7,
+    "totalHours": 45,
+    "price": 79.99,
+    "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400",
+    "lessons": [
+      {
+        "id": "3_1",
+        "title": "Digital Marketing Overview",
+        "description": "Understanding the digital marketing landscape",
+        "videoUrl": "https://example.com/video6.mp4",
+        "status": 2,
+        "duration": 25
+      },
+      {
+        "id": "3_2",
+        "title": "SEO Fundamentals",
+        "description": "Search engine optimization basics",
+        "videoUrl": "https://example.com/video7.mp4",
+        "status": 1,
+        "duration": 35
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Frontend Development with React",
+    "description": "Build modern web applications with React.js. Learn components, state management, and advanced React patterns.",
+    "category": "Web Development",
+    "rating": 4.6,
+    "totalHours": 50,
+    "price": 109.99,
+    "imageUrl": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400",
+    "lessons": [
+      {
+        "id": "4_1",
+        "title": "React Fundamentals",
+        "description": "Introduction to React and JSX",
+        "videoUrl": "https://example.com/video8.mp4",
+        "status": 2,
+        "duration": 30
+      },
+      {
+        "id": "4_2",
+        "title": "Components and Props",
+        "description": "Creating reusable React components",
+        "videoUrl": "https://example.com/video9.mp4",
+        "status": 0,
+        "duration": 45
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Mobile Development",
+    "iconUrl": "https://example.com/icons/mobile.png"
+  },
+  {
+    "id": "2",
+    "name": "UI/UX Design",
+    "iconUrl": "https://example.com/icons/design.png"
+  },
+  {
+    "id": "3",
+    "name": "Digital Marketing",
+    "iconUrl": "https://example.com/icons/marketing.png"
+  },
+  {
+    "id": "4",
+    "name": "Web Development",
+    "iconUrl": "https://example.com/icons/web.png"
+  },
+  {
+    "id": "5",
+    "name": "Data Science",
+    "iconUrl": "https://example.com/icons/data.png"
+  },
+  {
+    "id": "6",
+    "name": "Business",
+    "iconUrl": "https://example.com/icons/business.png"
+  }
+]
